@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the CathodeBERT paper (reference to be added on publication)."
+title: "CathodeBERT: fine-tuned domain language models for scoring candidate cathode materials from crystal-structure text"
+authors:
+  - name: "The CathodeBERT authors"
+license: MIT
+type: software
+# preferred-citation: to be added when the paper is published

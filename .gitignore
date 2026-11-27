@@ -1,0 +1,39 @@
+# trained weights and base models
+weights/
+models/
+*.pt
+*.bin
+*.safetensors
+*.ckpt
+
+# large or third-party files that users create or download themselves (see data/README.md)
+large/
+external/
+output/
+data/mp_structures/
+data/prescreen/
+data/csllm_scores/*.jsonl
+data/dataset/
+data/texts/
+data/energy_gnome/
+data/energy_gnome_ref/
+data/cathodesynth/
+data/cod/
+*.jsonl
+*.jsonl.gz
+*.npy
+*.zip
+
+# secrets and local configuration
+.env
+.env.*
+*.key
+config.yaml
+
+# Python / tools
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.vscode/
+.idea/
+*.log

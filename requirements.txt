@@ -1,0 +1,24 @@
+# Python 3.12. Versions of the environment used for the paper.
+# torch: the paper used a CUDA 12.8 nightly build (2.10.0.dev20250925+cu128); install the build that matches your GPU from
+# https://pytorch.org (any torch >= 2.4 with CUDA should work).
+torch>=2.4
+transformers==4.57.6
+tokenizers==0.22.2
+safetensors==0.7.0
+accelerate==1.13.0
+peft==0.21.2            # LoRA, used by training/embed.py when the base model is a causal language model (optional)
+numpy==1.26.4
+scipy==1.17.1
+scikit-learn==1.4.2
+pandas==2.2.2
+lightgbm==4.6.0         # gradient-boosting baseline used by training/train_gbdt.py
+pymatgen==2026.5.4
+robocrys==0.2.13        # structure description cards
+matminer==0.10.1
+pyxtal==1.1.5           # CSLLM-style crystal strings
+mp-api==0.46.1
+emmet-core==0.86.4
+pyarrow==24.0.0
+requests==2.34.2
+psutil==5.9.0
+inflect==7.5.0

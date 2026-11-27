@@ -1,0 +1,202 @@
+{
+ "split1:Na": {
+  "pos_train": 240,
+  "pos_test": 69,
+  "neg_train": 237,
+  "neg_test": 72,
+  "pos_test_fraction": 0.223,
+  "unassigned_put_in_train": 0
+ },
+ "split1:K": {
+  "pos_train": 80,
+  "pos_test": 27,
+  "neg_train": 76,
+  "neg_test": 31,
+  "pos_test_fraction": 0.252,
+  "unassigned_put_in_train": 0
+ },
+ "split1:Mg": {
+  "pos_train": 317,
+  "pos_test": 106,
+  "neg_train": 324,
+  "neg_test": 99,
+  "pos_test_fraction": 0.251,
+  "unassigned_put_in_train": 0
+ },
+ "split1:Ca": {
+  "pos_train": 340,
+  "pos_test": 95,
+  "neg_train": 331,
+  "neg_test": 104,
+  "pos_test_fraction": 0.218,
+  "unassigned_put_in_train": 0
+ },
+ "split1:Al": {
+  "pos_train": 69,
+  "pos_test": 26,
+  "neg_train": 58,
+  "neg_test": 37,
+  "pos_test_fraction": 0.274,
+  "unassigned_put_in_train": 0
+ },
+ "split2:Na": {
+  "pos_train": 248,
+  "pos_test": 61,
+  "neg_train": 225,
+  "neg_test": 84,
+  "pos_test_fraction": 0.197,
+  "unassigned_put_in_train": 0
+ },
+ "split2:K": {
+  "pos_train": 78,
+  "pos_test": 29,
+  "neg_train": 71,
+  "neg_test": 36,
+  "pos_test_fraction": 0.271,
+  "unassigned_put_in_train": 0
+ },
+ "split2:Mg": {
+  "pos_train": 318,
+  "pos_test": 105,
+  "neg_train": 318,
+  "neg_test": 105,
+  "pos_test_fraction": 0.248,
+  "unassigned_put_in_train": 0
+ },
+ "split2:Ca": {
+  "pos_train": 349,
+  "pos_test": 86,
+  "neg_train": 329,
+  "neg_test": 106,
+  "pos_test_fraction": 0.198,
+  "unassigned_put_in_train": 0
+ },
+ "split2:Al": {
+  "pos_train": 66,
+  "pos_test": 29,
+  "neg_train": 54,
+  "neg_test": 41,
+  "pos_test_fraction": 0.305,
+  "unassigned_put_in_train": 0
+ },
+ "split3:Na": {
+  "pos_train": 239,
+  "pos_test": 70,
+  "neg_train": 225,
+  "neg_test": 84,
+  "pos_test_fraction": 0.227,
+  "unassigned_put_in_train": 0
+ },
+ "split3:K": {
+  "pos_train": 79,
+  "pos_test": 28,
+  "neg_train": 72,
+  "neg_test": 35,
+  "pos_test_fraction": 0.262,
+  "unassigned_put_in_train": 0
+ },
+ "split3:Mg": {
+  "pos_train": 324,
+  "pos_test": 99,
+  "neg_train": 321,
+  "neg_test": 102,
+  "pos_test_fraction": 0.234,
+  "unassigned_put_in_train": 0
+ },
+ "split3:Ca": {
+  "pos_train": 337,
+  "pos_test": 98,
+  "neg_train": 327,
+  "neg_test": 108,
+  "pos_test_fraction": 0.225,
+  "unassigned_put_in_train": 0
+ },
+ "split3:Al": {
+  "pos_train": 69,
+  "pos_test": 26,
+  "neg_train": 60,
+  "neg_test": 35,
+  "pos_test_fraction": 0.274,
+  "unassigned_put_in_train": 0
+ },
+ "split4:Na": {
+  "pos_train": 238,
+  "pos_test": 71,
+  "neg_train": 226,
+  "neg_test": 83,
+  "pos_test_fraction": 0.23,
+  "unassigned_put_in_train": 0
+ },
+ "split4:K": {
+  "pos_train": 80,
+  "pos_test": 27,
+  "neg_train": 76,
+  "neg_test": 31,
+  "pos_test_fraction": 0.252,
+  "unassigned_put_in_train": 0
+ },
+ "split4:Mg": {
+  "pos_train": 330,
+  "pos_test": 93,
+  "neg_train": 321,
+  "neg_test": 102,
+  "pos_test_fraction": 0.22,
+  "unassigned_put_in_train": 0
+ },
+ "split4:Ca": {
+  "pos_train": 339,
+  "pos_test": 96,
+  "neg_train": 321,
+  "neg_test": 114,
+  "pos_test_fraction": 0.221,
+  "unassigned_put_in_train": 0
+ },
+ "split4:Al": {
+  "pos_train": 69,
+  "pos_test": 26,
+  "neg_train": 62,
+  "neg_test": 33,
+  "pos_test_fraction": 0.274,
+  "unassigned_put_in_train": 0
+ },
+ "split5:Na": {
+  "pos_train": 246,
+  "pos_test": 63,
+  "neg_train": 235,
+  "neg_test": 74,
+  "pos_test_fraction": 0.204,
+  "unassigned_put_in_train": 0
+ },
+ "split5:K": {
+  "pos_train": 79,
+  "pos_test": 28,
+  "neg_train": 74,
+  "neg_test": 33,
+  "pos_test_fraction": 0.262,
+  "unassigned_put_in_train": 0
+ },
+ "split5:Mg": {
+  "pos_train": 325,
+  "pos_test": 98,
+  "neg_train": 310,
+  "neg_test": 113,
+  "pos_test_fraction": 0.232,
+  "unassigned_put_in_train": 0
+ },
+ "split5:Ca": {
+  "pos_train": 344,
+  "pos_test": 91,
+  "neg_train": 326,
+  "neg_test": 109,
+  "pos_test_fraction": 0.209,
+  "unassigned_put_in_train": 0
+ },
+ "split5:Al": {
+  "pos_train": 66,
+  "pos_test": 29,
+  "neg_train": 60,
+  "neg_test": 35,
+  "pos_test_fraction": 0.305,
+  "unassigned_put_in_train": 0
+ }
+}

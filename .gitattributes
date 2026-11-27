@@ -1,0 +1,2 @@
+# keep every file byte-for-byte (result files are inputs of the byte-identical figure check)
+* -text
